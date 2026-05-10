@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+    .bg-image {
+        background-image: url(https://www.undp.org/sites/g/files/zskgke326/files/styles/scaled_image_large/public/2024-10/undp-gctisd-deeptech-vol6-2024.png?itok=LjC-Yyog);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 70vh;
+    }
+
+    .bg-color {
+        background-color: rgba(0, 0, 0, 0.619);
+        width: 100%;
+        height: 100%;
+    }
+</style>
+
+<body>
+    <!-- ================ NavBar ============== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-uppercase fw-bold" href="#">MY <span class="text-primary">BRAND</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Inventory</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ================ Get Start =============== -->
+    <section class="bg-image">
+        <div class="bg-color d-flex flex-column justify-content-center align-items-center">
+            <h1 class="text-white fw-bold display-5">Welcome to our Store</h1>
+            <p class="text-white lead">Provide hight-quality solution fot your modern need.</p>
+            <div>
+                <button class="btn btn-primary btn-lg">Explore Now!</button>
+            </div>
+        </div>
+    </section>
+    <!-- ================ Card ============== -->
+    <section class="container mt-5 mb-5">
+        <h2 class="mb-4 text-center">Feature Products</h2>
+        <div class="row g-2">
+            <div class="col-xxl-4 col-xl-4 col-lg-6 col-md-6 col-sm-12 col-12">
+                <div class="border rounded p-4 shadow">
+                    <h3>Premium Gedget</h3>
+                    <p>Some quick example text to build on a cord title and make up the bulk od the card's content.</p>
+                    <button class="btn btn-outline-primary ">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-xxl-4 col-xl-4 col-lg-6 col-md-6 col-sm-12 col-12">
+                <div class="border border-primary rounded-3 p-4 shadow">
+                    <h3>Premium Gedget</h3>
+                    <p>Some quick example text to build on a cord title and make up the bulk od the card's content.</p>
+                    <button class="btn btn-primary ">Buy Now</button>
+                </div>
+            </div>
+            <div class="col-xxl-4 col-xl-4 col-lg-6 col-md-6 col-sm-12 col-12">
+                <div class="border rounded p-4 shadow">
+                    <h3>Premium Gedget</h3>
+                    <p>Some quick example text to build on a cord title and make up the bulk od the card's content.</p>
+                    <button class="btn btn-outline-primary ">Buy Now</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================ Product ============== -->
+    <section class="bg-light py-4">
+        <section class="container mt-5 mb-5">
+            <h3 class="mb-4 text-center">Product Inventory</h3>
+            <div class="table-responsive">
+                <table class="table table-hover table-bordered">
+                    <thead class="table-dark text-nowrap">
+                        <tr>
+                            <th>#ID</th>
+                            <th>Product Name</th>
+                            <th>Category</th>
+                            <th>Stock</th>
+                            <th>Price</th>
+                            <th>Active</th>
+                        </tr>
+                    </thead>
+                    <tbody class="align-middle text-nowrap">
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                    <tbody class="align-middle">
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        <tr>
+                            <td>101</td>
+                            <td>Wireless Mouse</td>
+                            <td>Electronics</td>
+                            <td>25</td>
+                            <td>$29.99</td>
+                            <td class="text-center">
+                                <button class="btn btn-primary"><i class="bi bi-pencil-square"></i>Edit</button>
+                                <button class="btn btn-danger"><i class="bi bi-trash3"></i>Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+    </section>
+    <!-- ================ Information ================= -->
+    <section class="py-5">
+        <h3 class="text-center fw-bold">Contact us</h3>
+        <div class="row">
+            <div class="col-xxl-6 col-xl-8 col-lg-10 col-md-10 col-sm-10 col-12 m-auto">
+                <form class="rounded shadow p-4">
+                    <div>
+                        <label class="form-label">Full Name</label>
+                        <Input class="form-control" type="text" placeholder="Enter Your Name"></Input>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Address & Email</label>
+                        <Input class="form-control" type="email" placeholder="Enter Your Email"></Input>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" style="height: 100px;" placeholder="Enter Message.........."></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <button class="btn btn-dark w-100">Send</button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-dark">
+        <p class="text-center bg-dark text-white p-3">&copy;2026 MyBrand Inc. All rights reserved.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
